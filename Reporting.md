@@ -6,7 +6,7 @@ One required expectation about the CSV file is the precisely corresponding heade
 
 * `PhaseName`: Identifies the executed atomic phase. It is recommended to name differently the phases which involve various functionalities.
 * `Tool`: The name of the measured tool.
-* `Iteration`: Indicates the number of executions of one certain phase in a running benchmark.
+* `Iteration`: Denotes the number of executions of one certain phase in a running benchmark.
 * `CaseName`: Identifies the benchmark case after its name.
 * `MetricValue`: The exact value of the measured metric. This one will be represented on the y-axis on the plots.
 * `RunIndex`: Similarly to the iteration parameter, it denotes an index, however, it is related to the number of running benchmarks with same configurations. The RunIndex parameter assures that every benchmark with the same configuration can be treated separately, and thus, (typically) the median of the uniform metric values are represented. In the other case, if the RunIndex values were the same as the other configuration parameters (as Tool, Scenario, Size etc.), the values of the same metrics would be summarised.
@@ -49,7 +49,7 @@ The reporting mechanism is controlled by the `reporting/config.json` file. A pos
 
 As it is seen above, key-value parameters define what kind of plots are being generated precisely. The parameters and their possible values are the following:
  * `X_Dimension`: Defines the represented dimension on the x-axis. Its value can be chosen from the predefined header.
- * `Legend`: Indicates the legend on the plot. The results will be grouped by this parameter.
+ * `Legend`: Presents the legend on the plot. The results will be grouped by this parameter.
  * `Summarize_Function`: It includes arbitrary number of benchmark phases as an array. Every listed phase and the corresponding metric values to them will be summarised on the diagrams. For clarity's sake, the configuration above entails that the values of the defined metric (Time) will be summarised, restricted to the given phases, Check and Edit.
  * `Title`: This string will be showed on the plots as a title. In order to receive comprehensive fitting titles to the current diagram, it is feasible to define templates in the title, which will be injected by the current value of certain parameter. For instance, the configuration above defines a title with the templates SCENARIO and CASENAME. As a result, the certain name of the scenario and the current benchmark case will be inserted to the string, thus, it will correspond to represented data as well. The possible templates: `SCENARIO`, `TOOL`, `SIZE`, `CASENAME`, `PHASENAME`. It is necessitated to write every one of them uppercase.
  * `Metrics`: Similarly to the Summarize_Function, it represents an array, and contains the metrics which will be represented on plots. In other words, the listed metrics and the belonging values to them will be summarised on the diagrams.

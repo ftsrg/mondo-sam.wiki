@@ -80,7 +80,7 @@ As it is illustrated above, key-value parameters define the exact plot that will
  * `Max_Iteration`: Similarly the previous one, but defines the maximum iteration. If the value equals to -1 (or lower), every possible iteration will take into account.
  * `Y_Label`: Names the label on y-axis.
  * `X_Axis_Scale and Y_Axis_Scale`: Determine the scales on axes. Three options are available: `con`: continuous, `log2`: two-base logarithm, `factor`: handle the values as factors.
- * `Extensions`: The generated plots will be saved to the given format.
+ * `Extension`: The generated plots will be saved to the given format.
 
 Furthermore, there is a chance to adjust optional parameters as well. These are the following:
 
